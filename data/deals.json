@@ -89,6 +89,23 @@
     "verified_on": "2026-12-01"
   },
   {
+    "id": "afrc",
+    "brand": "Armed Forces Recreation Centers",
+    "category": "hotels",
+    "title": "Shades of Green, Hale Koa, Dragon Hill Lodge, and Edelweiss rates by rank",
+    "discount": "Military resort rooms priced by rank for Oct 1, 2026 to Sep 30, 2027. A standard room at Shades of Green (Walt Disney World) is $189 to $267 a night, and a Resort View room at Hale Koa (Waikiki) is $199 to $279 for leisure stays. Hale Koa says its rates carry no taxes or resort fee.",
+    "eligibility": [
+      "active-duty",
+      "veteran",
+      "retiree",
+      "reserve-guard",
+      "spouse-family",
+      "gold-star"
+    ],
+    "official_url": "https://www.shadesofgreen.org/about-shades-green/eligibility",
+    "verified_on": "2026-12-02"
+  },
+  {
     "id": "enterprise",
     "brand": "Enterprise Rent-A-Car",
     "category": "car-rental",
@@ -230,14 +247,14 @@
     "brand": "Dell",
     "category": "electronics",
     "title": "Dell Heroes / Military Discount",
-    "discount": "Exclusive member discounts on eligible PCs and electronics on Dell.com. Dell’s official Heroes page does not publish a single percentage.",
+    "discount": "Member discounts on eligible PCs and electronics on Dell.com. Dell’s Heroes page now says “Save up to 10% extra” in its sign-up steps. That is a ceiling, not a flat 10% on every item.",
     "eligibility": [
       "active-duty",
       "veteran",
       "retiree"
     ],
     "official_url": "https://www.dell.com/en-us/shop/member/lp/heroes",
-    "verified_on": "2026-11-29"
+    "verified_on": "2026-12-02"
   },
   {
     "id": "microsoft",
@@ -266,7 +283,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.hp.com/us-en/shop/cv/hp-frontline-heroes",
-    "verified_on": "2026-11-26"
+    "verified_on": "2026-12-02"
   },
   {
     "id": "toyota",
@@ -299,7 +316,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.hyundaiusa.com/us/en/special-programs/military",
-    "verified_on": "2026-12-01"
+    "verified_on": "2026-12-02"
   },
   {
     "id": "jeep",
@@ -391,7 +408,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.snhu.edu/student-experience/military-student-experience/military-discounts-and-partnerships",
-    "verified_on": "2026-11-23"
+    "verified_on": "2026-12-02"
   },
   {
     "id": "phoenix",
