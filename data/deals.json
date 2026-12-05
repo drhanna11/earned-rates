@@ -86,7 +86,23 @@
       "gold-star"
     ],
     "official_url": "https://www.afvclub.com/new-member-welcome",
-    "verified_on": "2026-12-03"
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "aft",
+    "brand": "American Forces Travel",
+    "category": "hotels",
+    "title": "Official military leisure travel site: hotels, flights, cars, cruises",
+    "discount": "Member rates on hotels, flights, rental cars, cruises, and packages through the Department of War’s official MWR travel site, supported by Priceline. Military OneSource cites hotel rooms up to 50% off and rental-car savings averaging $10 to $18 a day; the deepest hotel savings come from non-cancellable bookings.",
+    "eligibility": [
+      "active-duty",
+      "veteran",
+      "retiree",
+      "reserve-guard",
+      "spouse-family"
+    ],
+    "official_url": "https://www.americanforcestravel.com/",
+    "verified_on": "2026-12-04"
   },
   {
     "id": "afrc",
@@ -158,7 +174,7 @@
       "reserve-guard"
     ],
     "official_url": "https://www.united.com/en/us/fly/company/company-info/military-benefits-and-discounts.html",
-    "verified_on": "2026-11-25"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "aa",
@@ -171,7 +187,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.aa.com/web/i18n/customer-service/programs-products/military-benefits.html",
-    "verified_on": "2026-11-25"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "delta",
@@ -197,7 +213,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.southwest.com/military-travel/",
-    "verified_on": "2026-11-25"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "alaska",
@@ -211,7 +227,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.alaskaair.com/content/about-us/social-responsibility/salute-to-service",
-    "verified_on": "2026-11-25"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "apple",
@@ -226,7 +242,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.apple.com/shop/browse/home/veterans_military",
-    "verified_on": "2026-11-29"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "samsung",
@@ -240,7 +256,7 @@
       "retiree"
     ],
     "official_url": "https://www.samsung.com/us/shop/offer-program/military/",
-    "verified_on": "2026-11-29"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "dell",
@@ -316,7 +332,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.hyundaiusa.com/us/en/special-programs/military",
-    "verified_on": "2026-12-03"
+    "verified_on": "2026-12-04"
   },
   {
     "id": "jeep",
