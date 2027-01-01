@@ -270,7 +270,7 @@
       "retiree"
     ],
     "official_url": "https://www.dell.com/en-us/shop/member/lp/heroes",
-    "verified_on": "2026-12-30"
+    "verified_on": "2026-12-31"
   },
   {
     "id": "microsoft",
@@ -299,7 +299,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.hp.com/us-en/shop/cv/hp-frontline-heroes",
-    "verified_on": "2026-12-27"
+    "verified_on": "2026-12-31"
   },
   {
     "id": "toyota",
@@ -317,22 +317,6 @@
     ],
     "official_url": "https://www.toyota.com/military-rebate/",
     "verified_on": "2026-12-28"
-  },
-  {
-    "id": "hyundai",
-    "brand": "Hyundai",
-    "category": "automotive",
-    "title": "Hyundai Military Program",
-    "discount": "$500 bonus toward the purchase or lease of an eligible new Hyundai vehicle. Offer is good January 7, 2026 through December 31, 2026.",
-    "eligibility": [
-      "active-duty",
-      "reserve-guard",
-      "veteran",
-      "retiree",
-      "spouse-family"
-    ],
-    "official_url": "https://www.hyundaiusa.com/us/en/special-programs/military",
-    "verified_on": "2026-12-30"
   },
   {
     "id": "jeep",
@@ -363,7 +347,7 @@
       "spouse-family"
     ],
     "official_url": "https://www.gmmilitaryappreciation.com/about-the-discount/",
-    "verified_on": "2026-12-27"
+    "verified_on": "2026-12-31"
   },
   {
     "id": "ford",
@@ -589,7 +573,7 @@
       "gold-star"
     ],
     "official_url": "https://www.nps.gov/planyourvisit/veterans-and-gold-star-families-free-access.htm",
-    "verified_on": "2026-12-06"
+    "verified_on": "2026-12-31"
   },
   {
     "id": "linkedin",
